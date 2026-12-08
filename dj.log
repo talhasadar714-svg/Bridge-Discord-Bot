@@ -1,0 +1,13 @@
+18:51:22 INFO    dj: [ortam] python 3.11.0 (Windows 10)
+18:51:22 INFO    dj: [ortam] discord.py 2.7.1
+18:51:22 INFO    dj: [ortam] nacl: 1.5.0
+18:51:22 INFO    dj: [ortam] davey: 0.1.7
+18:51:22 INFO    dj: [ortam] yt_dlp: 2026.12.06
+18:51:22 INFO    dj: [ortam] numpy: 2.4.6
+18:51:22 INFO    dj: [ortam] fastapi: 0.165.2
+18:51:22 INFO    dj: [ortam] uvicorn: 0.55.0
+18:51:22 INFO    dj: [ortam] davey etkin (has_dave): True
+18:51:22 INFO    dj: [ortam] opus yuklu (su an): False
+18:51:22 INFO    dj: [ortam] ffmpeg yolu: C:\Users\kerimcan\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin\ffmpeg.EXE
+18:51:22 INFO    dj: [ortam] ffmpeg: ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+18:51:22 INFO    dj: Log dosyasi: C:\Users\kerimcan\OneDrive\Desktop\dj ses\dj.log
