@@ -23,7 +23,7 @@
 * **9-Language Support**
   * Automatically detects the user's language and responds in **English, Turkish, German, French, Spanish, Italian, Portuguese, Russian, or Arabic**
  
-    [Bridge](picture1.png)
+    ![Bridge](picture1.png)
 
 ## Commands
 
