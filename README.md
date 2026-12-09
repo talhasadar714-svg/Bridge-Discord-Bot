@@ -32,7 +32,6 @@
 * `/settings show` — View the server's current AI configuration with a masked key
 * `/settings model` — Update and validate the model used with the server's key
 * `/settings delete` — Remove the server's custom key and revert to default settings
-* `/emoji-ekle` — Add one or up to five image attachments as custom server emojis
 
   ![Bridge](picture2.png)
 
