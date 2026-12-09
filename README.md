@@ -22,6 +22,8 @@
   * Upload up to **5 images at once** (`PNG`, `JPG`, `GIF`, `WEBP` up to 256 KB each) with automatic name sanitization and collision handling
 * **9-Language Support**
   * Automatically detects the user's language and responds in **English, Turkish, German, French, Spanish, Italian, Portuguese, Russian, or Arabic**
+ 
+    ![Bridge Bot Gorsel](Ekran görüntüsü 2026-12-09 015727.png)
 
 ## Commands
 
