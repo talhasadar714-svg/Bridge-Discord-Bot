@@ -23,7 +23,7 @@
 * **9-Language Support**
   * Automatically detects the user's language and responds in **English, Turkish, German, French, Spanish, Italian, Portuguese, Russian, or Arabic**
  
-    ![Bridge Bot Gorsel](Ekran_görüntüsü_2026-12-09_015727.png)
+    ![Bridge Bot Gorsel](picture1)
 
 ## Commands
 
