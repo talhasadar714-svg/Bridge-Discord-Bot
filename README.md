@@ -34,6 +34,8 @@
 * `/settings delete` — Remove the server's custom key and revert to default settings
 * `/emoji-ekle` — Add one or up to five image attachments as custom server emojis
 
+  ![Bridge](picture2.png)
+
 ## Setup & Installation
 
 1. **Clone or download the repository** and install dependencies:
